@@ -1,9 +1,12 @@
 services:
   - type: web
     name: educloud-bi
-    runtime: docker
+    runtime: python
     plan: free
+    region: frankfurt
     healthCheckPath: /api/health
+    buildCommand: pip install --disable-pip-version-check -r requirements-prod.txt
+    startCommand: bash render-start.sh
     envVars:
       - key: APP_ENV
         value: production
@@ -11,7 +14,5 @@ services:
         generateValue: true
       - key: TRUST_PROXY
         value: "true"
-      - key: APP_URL
-        sync: false
-      - key: CORS_ORIGINS
-        sync: false
+      - key: FRONTEND_DIST
+        value: /opt/render/project/src/dist
