@@ -1,0 +1,1 @@
+Demo login — password EduDemo#2026: admin@demo.edu, director@demo.edu, teacher@demo.edu, accountant@demo.edu, parent@demo.edu, student@demo.edu, superadmin@demo.edu

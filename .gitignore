@@ -1,0 +1,12 @@
+*.db
+*.db-*
+.dev_secret
+.venv/
+venv/
+.env
+__pycache__/
+.pytest_cache/
+node_modules/
+exports/
+frontend/dist/
+.dev_secret

@@ -1,0 +1,14 @@
+node_modules
+.venv
+dist
+__pycache__
+*.pyc
+.pytest_cache
+.git
+.gitignore
+.env
+.dev_secret
+educloud.db
+*.pdf
+docs
+tests

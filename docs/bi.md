@@ -1,0 +1,3 @@
+# Business intelligence
+Ten dashboards under `/api/analytics/<name>`: general, academic, attendance, financial, teachers, enrollment, communication, resources, early-warning, strategic. Global filters (all dashboards): `year_id`, `term` (1-3), `level`, `class_id`, `subject_id`, `from`, `to`. Exports: `/api/analytics/<name>/export?format=pdf|csv`. Access: `bi:read` (admin, director); accountants only get `financial` (`bi:finance`). Results are cached per (school, filters) and invalidated by `data_version`.
+Definitions: pass mark 10/20; attendance rate = present+late / recorded; collection rate = collected / billed; average = coefficient-weighted. Charts are plain SVG (no library) so they print and export reliably.
